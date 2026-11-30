@@ -4,9 +4,17 @@ extends CharacterBody2D
 const SPEED = 25
 const JUMP_VELOCITY = -200
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
-
+var pause = -1
 
 func _physics_process(delta: float) -> void:
+#	if Input.is_action_just_pressed("pause"):
+#		if pause == 1:
+#			get_tree().paused = true
+#			pause = pause
+#		elif pause == -1:
+#			get_tree().paused = false
+#			pause = 1
+
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
