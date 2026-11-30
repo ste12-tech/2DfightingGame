@@ -3,6 +3,7 @@ extends CharacterBody2D
 
 const SPEED = 25
 const JUMP_VELOCITY = -200
+@onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 
 func _physics_process(delta: float) -> void:
@@ -21,5 +22,12 @@ func _physics_process(delta: float) -> void:
 		velocity.x = direction * SPEED
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-
+	var left := Input.is_action_pressed("left")
+	if left:
+		animated_sprite_2d.flip_h = true
+	var right := Input.is_action_pressed("right")
+	if right:
+		animated_sprite_2d.flip_h = false
+	
+		
 	move_and_slide()

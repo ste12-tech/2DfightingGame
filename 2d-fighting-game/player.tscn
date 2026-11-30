@@ -290,11 +290,11 @@ radius = 119.60133
 z_index = 100
 scale = Vector2(0.13377778, 0.11922479)
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=121087517]
+[node name="Player" type="CharacterBody2D" parent="." unique_id=121087517]
 collision_layer = 2
 script = ExtResource("1_onrkg")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1596010908]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1596010908]
 position = Vector2(34.441032, 25.259432)
 scale = Vector2(13.731986, 15.196321)
 sprite_frames = SubResource("SpriteFrames_1qqob")
@@ -302,12 +302,12 @@ animation = &"Walk"
 autoplay = "Walk"
 frame_progress = 0.9985907
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=329582120]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=329582120]
 zoom = Vector2(10, 10)
 limit_bottom = 24
 limit_smoothed = true
 position_smoothing_enabled = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1234805673]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1234805673]
 position = Vector2(29.900331, 92.262695)
 shape = SubResource("CircleShape2D_1qqob")
