@@ -228,7 +228,7 @@ _data = {
 scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Player" parent="." unique_id=310246453 instance=ExtResource("1_cohtu")]
-position = Vector2(-10.991472, -27.43274)
+position = Vector2(-13.73934, -27.432737)
 scale = Vector2(0.05872282, 0.0552764)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1323415230]
@@ -307,7 +307,7 @@ shape = SubResource("WorldBoundaryShape2D_1qqob")
 [node name="Enemy" type="Node" parent="." unique_id=63201743]
 
 [node name="Slime" parent="Enemy" unique_id=316570061 instance=ExtResource("6_nspe4")]
-position = Vector2(5, 7)
+position = Vector2(6.9999995, 7)
 scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Slime2" parent="Enemy" unique_id=1507699213 instance=ExtResource("6_nspe4")]
