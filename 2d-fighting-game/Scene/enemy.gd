@@ -13,6 +13,7 @@ func _process(delta):
 	if ray_cast_left.is_colliding():
 		direction = 1
 		animated_sprite_2d.flip_h = false
+		
 	if ray_cast_right.is_colliding():
 		direction = -1
 		animated_sprite_2d.flip_h = true

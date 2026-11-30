@@ -5,9 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://dggpr3c038kpm" path="res://Scene/Platform.tscn" id="3_2j816"]
 [ext_resource type="PackedScene" uid="uid://pquvcrl5wxje" path="res://Scene/coin.tscn" id="4_g3fkh"]
 [ext_resource type="PackedScene" uid="uid://bkewi2l4t7n5x" path="res://Scene/Killzone.tscn" id="5_jwmyi"]
-[ext_resource type="PackedScene" uid="uid://bjgtebr13jmv6" path="res://Scene/enemy.tscn" id="6_nspe4"]
 [ext_resource type="FontFile" uid="uid://ckrustcgc0kfc" path="res://Assets/fonts/PixelOperator8.ttf" id="7_aawhf"]
 [ext_resource type="Script" uid="uid://02tx6er0b1d4" path="res://Scene/game_manager.gd" id="8_kcbv6"]
+[ext_resource type="PackedScene" uid="uid://bipeeelygjses" path="res://Scene/enemy2.tscn" id="8_tujvx"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1ig2n"]
 distance = -269.35733
@@ -304,16 +304,6 @@ position = Vector2(420.4238, 3.8146973e-06)
 scale = Vector2(7.1917777, 1)
 shape = SubResource("WorldBoundaryShape2D_1qqob")
 
-[node name="Enemy" type="Node" parent="." unique_id=63201743]
-
-[node name="Slime" parent="Enemy" unique_id=316570061 instance=ExtResource("6_nspe4")]
-position = Vector2(6.9999995, 7)
-scale = Vector2(0.3639185, 0.36452797)
-
-[node name="Slime2" parent="Enemy" unique_id=1507699213 instance=ExtResource("6_nspe4")]
-position = Vector2(-23, 6.9999995)
-scale = Vector2(0.3639185, 0.36452797)
-
 [node name="Lable" type="Node" parent="." unique_id=1945933451]
 
 [node name="GB" type="Label" parent="Lable" unique_id=1765950713]
@@ -354,3 +344,13 @@ theme_override_fonts/font = ExtResource("7_aawhf")
 theme_override_font_sizes/font_size = 8
 text = "you collected 
 x amount of words"
+
+[node name="Enemy" type="Node" parent="." unique_id=1156518947]
+
+[node name="Enemy" parent="Enemy" unique_id=1218311391 instance=ExtResource("8_tujvx")]
+position = Vector2(-20.999998, 6.9999995)
+scale = Vector2(0.3639185, 0.36452797)
+
+[node name="Enemy2" parent="Enemy" unique_id=85562216 instance=ExtResource("8_tujvx")]
+position = Vector2(3, 7.0000005)
+scale = Vector2(0.3639185, 0.36452797)
