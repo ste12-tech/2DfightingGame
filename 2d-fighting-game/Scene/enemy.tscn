@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bjgtebr13jmv6"]
 
 [ext_resource type="Texture2D" uid="uid://chqqpm5hr2i2b" path="res://Assets/Sprite/slime_green.png" id="1_4gyqm"]
-[ext_resource type="Script" uid="uid://bkow3m3nyw2cw" path="res://enemy.gd" id="1_qi2p4"]
-[ext_resource type="PackedScene" uid="uid://bkewi2l4t7n5x" path="res://Killzone.tscn" id="2_qi2p4"]
+[ext_resource type="Script" uid="uid://bkow3m3nyw2cw" path="res://Scene/enemy.gd" id="1_qi2p4"]
+[ext_resource type="PackedScene" uid="uid://bkewi2l4t7n5x" path="res://Scene/Killzone.tscn" id="2_qi2p4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_iifgy"]
 atlas = ExtResource("1_4gyqm")
@@ -50,7 +50,7 @@ script = ExtResource("1_qi2p4")
 sprite_frames = SubResource("SpriteFrames_1ig2n")
 animation = &"Idle"
 autoplay = "Idle"
-frame_progress = 0.25531498
+frame_progress = 0.3043668
 
 [node name="Killzone#" parent="." unique_id=1371053770 instance=ExtResource("2_qi2p4")]
 

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dkylwnmn33h0r"]
 
-[ext_resource type="Script" uid="uid://b6qjohbbf1756" path="res://character_body_2d.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://b6qjohbbf1756" path="res://Scene/character_body_2d.gd" id="1_onrkg"]
 [ext_resource type="Texture2D" uid="uid://dyjq43t60pwqg" path="res://Assets/Sprite/knight.png" id="2_onrkg"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i3pqv"]
@@ -34,6 +34,10 @@ region = Rect2(64, 0, 32, 32)
 [sub_resource type="AtlasTexture" id="AtlasTexture_n7ghd"]
 atlas = ExtResource("2_onrkg")
 region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
+atlas = ExtResource("2_onrkg")
+region = Rect2(64, 160, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nvl01"]
 atlas = ExtResource("2_onrkg")
@@ -185,6 +189,14 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_onrkg")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_nvl01")
 }, {
 "duration": 1.0,
@@ -300,7 +312,7 @@ scale = Vector2(13.731986, 15.196321)
 sprite_frames = SubResource("SpriteFrames_1qqob")
 animation = &"Walk"
 autoplay = "Walk"
-frame_progress = 0.9985907
+frame_progress = 0.6639835
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=329582120]
 zoom = Vector2(10, 10)

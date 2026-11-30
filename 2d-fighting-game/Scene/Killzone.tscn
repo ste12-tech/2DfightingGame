@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bkewi2l4t7n5x"]
 
-[ext_resource type="Script" uid="uid://d3ei2havihqks" path="res://killzone.gd" id="1_bw3er"]
+[ext_resource type="Script" uid="uid://d3ei2havihqks" path="res://Scene/killzone.gd" id="1_bw3er"]
 
 [node name="Killzone#" type="Area2D" unique_id=1371053770]
 collision_mask = 2
