@@ -19,3 +19,8 @@ func _process(delta):
 		animated_sprite_2d.flip_h = true
 
 	position.x += direction * speed * delta
+
+
+
+	
+	

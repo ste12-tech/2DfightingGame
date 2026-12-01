@@ -310,9 +310,9 @@ script = ExtResource("1_onrkg")
 position = Vector2(34.441032, 25.259432)
 scale = Vector2(13.731986, 15.196321)
 sprite_frames = SubResource("SpriteFrames_1qqob")
-animation = &"Walk"
+animation = &"roll"
 autoplay = "Walk"
-frame_progress = 0.6639835
+frame_progress = 0.6216809
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=329582120]
 zoom = Vector2(10, 10)
