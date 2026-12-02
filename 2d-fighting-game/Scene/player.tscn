@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b6qjohbbf1756" path="res://Scene/character_body_2d.gd" id="1_onrkg"]
 [ext_resource type="Texture2D" uid="uid://dyjq43t60pwqg" path="res://Assets/Sprite/knight.png" id="2_onrkg"]
+[ext_resource type="Texture2D" uid="uid://ba2cvx5s0hlhp" path="res://Assets/Sprite/Heart.png" id="3_xa75v"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_i3pqv"]
 atlas = ExtResource("2_onrkg")
@@ -295,14 +296,15 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_1qqob"]
-radius = 119.60133
+[sub_resource type="CircleShape2D" id="CircleShape2D_1ig2n"]
+radius = 101.23427
 
 [node name="Player" type="Node2D" unique_id=310246453]
 z_index = 100
 scale = Vector2(0.13377778, 0.11922479)
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=121087517]
+scale = Vector2(0.81360227, 0.77736145)
 collision_layer = 2
 script = ExtResource("1_onrkg")
 
@@ -320,6 +322,33 @@ limit_bottom = 24
 limit_smoothed = true
 position_smoothing_enabled = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1234805673]
-position = Vector2(29.900331, 92.262695)
-shape = SubResource("CircleShape2D_1qqob")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1468221161]
+position = Vector2(36.750557, 97.107544)
+scale = Vector2(0.9075621, -1.0018519)
+shape = SubResource("CircleShape2D_1ig2n")
+
+[node name="Heart" type="Sprite2D" parent="Player" unique_id=2089340467]
+visible = false
+position = Vector2(-224.25247, -142.5878)
+scale = Vector2(6.5729246, 7.7588515)
+texture = ExtResource("3_xa75v")
+
+[node name="Heart2" type="Sprite2D" parent="Player" unique_id=1547338118]
+visible = false
+position = Vector2(-303.19205, -140.26646)
+scale = Vector2(6.5729246, 7.7588515)
+texture = ExtResource("3_xa75v")
+
+[node name="Heart3" type="Sprite2D" parent="Player" unique_id=1652971036]
+visible = false
+position = Vector2(-395.06842, -140.26645)
+scale = Vector2(6.5729246, 7.7588515)
+texture = ExtResource("3_xa75v")
+
+[node name="Label" type="Label" parent="Player" unique_id=1682288260]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Timer2" type="Timer" parent="." unique_id=1970831083]
+wait_time = 1.5
+one_shot = true

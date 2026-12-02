@@ -5,6 +5,16 @@ const SPEED = 25
 const JUMP_VELOCITY = -200
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 var pause = -1
+@onready var heart_2: Sprite2D = $Heart2
+@onready var heart_3: Sprite2D = $Heart3
+@onready var heart: Sprite2D = $Heart
+@onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
+var offset = Vector2(-100, 50)
+var offset2 = Vector2(-100, 100)
+var offset3 = Vector2(-100, 150)
+
+
+
 
 func _physics_process(delta: float) -> void:
 #	if Input.is_action_just_pressed("pause"):
@@ -18,14 +28,22 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+	
+	heart.position = global_position + offset
+	heart_2.position = global_position + offset2
+	heart_3.position = global_position + offset3
 
-	# Handle jump.
+	
+	
+	
+	
+	
+	# Handle jummp
 	#if Input.is_action_just_pressed("jump") and is_on_floor():
 		#velocity.y = JUMP_VELOCITY
 	if Input.is_action_just_pressed("jump") and airjump > 0:
 		velocity.y = JUMP_VELOCITY
 		airjump += -1
-		print(airjump)
 	if is_on_floor():
 		airjump = 1
 	# Get the input direction and handle the movement/deceleration.
