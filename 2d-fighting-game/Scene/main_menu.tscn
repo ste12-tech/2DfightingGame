@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://xjsfjvcokkdu" path="res://Screenshot 2026-12-02 225214.png" id="2_pvidh"]
 [ext_resource type="FontFile" uid="uid://ckrustcgc0kfc" path="res://Assets/fonts/PixelOperator8.ttf" id="3_hptlk"]
 [ext_resource type="FontFile" uid="uid://2g0ej3y74kia" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="4_oqads"]
+[ext_resource type="Script" uid="uid://d0ttdk7sbswf6" path="res://Scene/audio_controll.gd" id="5_pvidh"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ig2n"]
 texture = ExtResource("2_pvidh")
@@ -51,6 +52,19 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 corner_detail = 16
 
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_1ig2n"]
+content_margin_left = 95.0
+color = Color(0.5689727, 0.56897277, 0.5689727, 1)
+thickness = 5
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_hptlk"]
+color = Color(0.30659404, 0.51685184, 1, 1)
+thickness = 5
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_kqsxi"]
+color = Color(0.31784156, 0.52360195, 0.99233705, 1)
+thickness = 5
+
 [node name="MainMenu" type="Control" unique_id=2133004622]
 layout_mode = 3
 anchors_preset = 15
@@ -60,7 +74,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kqsxi")
 
-[node name="Panel" type="Panel" parent="." unique_id=201028799]
+[node name="Backround" type="Panel" parent="." unique_id=201028799]
 layout_mode = 0
 offset_left = 3.0
 offset_top = 5.0
@@ -68,7 +82,20 @@ offset_right = 1147.0
 offset_bottom = 661.0
 theme_override_styles/panel = SubResource("StyleBoxTexture_1ig2n")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=890193076]
+[node name="Title" type="Label" parent="." unique_id=721216407]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 192.0
+offset_right = 878.0
+offset_bottom = 224.0
+theme_override_colors/font_color = Color(0.24269372, 1, 0, 1)
+theme_override_fonts/font = ExtResource("4_oqads")
+theme_override_font_sizes/font_size = 32
+text = "Godot Adventure Game"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=890193076]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.3828125
@@ -79,7 +106,7 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="StartGame" type="Button" parent="VBoxContainer" unique_id=349195999]
+[node name="StartGame" type="Button" parent="Buttons" unique_id=349195999]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
@@ -91,7 +118,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
 theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
 text = "Start Game"
 
-[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1693046083]
+[node name="Button2" type="Button" parent="Buttons" unique_id=1693046083]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
@@ -103,7 +130,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
 theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
 text = "Options"
 
-[node name="Button3" type="Button" parent="VBoxContainer" unique_id=2021317445]
+[node name="Button3" type="Button" parent="Buttons" unique_id=2021317445]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
@@ -115,19 +142,72 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
 theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
 text = "Exit"
 
-[node name="Title" type="Label" parent="." unique_id=721216407]
-layout_mode = 0
-offset_left = 274.0
-offset_top = 188.0
-offset_right = 878.0
-offset_bottom = 220.0
-theme_override_colors/font_color = Color(0.24269372, 1, 0, 1)
-theme_override_fonts/font = ExtResource("4_oqads")
-theme_override_font_sizes/font_size = 32
-text = "Godot Adventure Game"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="Options" type="Panel" parent="." unique_id=1764106556]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -351.0
+offset_top = -192.0
+offset_right = 354.25
+offset_bottom = 191.25
+grow_horizontal = 2
+grow_vertical = 2
 
-[connection signal="pressed" from="VBoxContainer/StartGame" to="." method="_on_start_game_pressed"]
-[connection signal="pressed" from="VBoxContainer/Button2" to="." method="onsettings_pressed"]
-[connection signal="pressed" from="VBoxContainer/Button3" to="." method="onexit_pressed"]
+[node name="Label" type="Label" parent="Options" unique_id=1901668887]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -73.0
+offset_top = 20.0
+offset_right = 73.0
+offset_bottom = 85.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_oqads")
+theme_override_font_sizes/font_size = 22
+text = "Options
+"
+
+[node name="Button" type="Button" parent="Options" unique_id=1102341337]
+layout_mode = 0
+offset_left = 332.0
+offset_top = 335.0
+offset_right = 369.0
+offset_bottom = 366.0
+theme_override_fonts/font = ExtResource("3_hptlk")
+text = "Exit
+"
+
+[node name="AudioControll" type="HSlider" parent="Options" unique_id=997826269]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 65.0
+offset_right = 409.0
+offset_bottom = 88.0
+theme_override_styles/slider = SubResource("StyleBoxLine_1ig2n")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_hptlk")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_kqsxi")
+min_value = -60.0
+max_value = 0.0
+script = ExtResource("5_pvidh")
+audio_bus_name = "Music"
+
+[node name="Volume" type="Label" parent="Options" unique_id=1897536840]
+layout_mode = 0
+offset_left = 429.0
+offset_top = 67.0
+offset_right = 519.0
+offset_bottom = 90.0
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 16
+text = "Music"
+
+[connection signal="pressed" from="Buttons/StartGame" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="Buttons/Button2" to="." method="onsettings_pressed"]
+[connection signal="pressed" from="Buttons/Button3" to="." method="onexit_pressed"]
+[connection signal="pressed" from="Options/Button" to="." method="_on_button_pressed"]
+[connection signal="value_changed" from="Options/AudioControll" to="Options/AudioControll" method="_on_value_changed"]

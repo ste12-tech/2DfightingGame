@@ -226,7 +226,7 @@ _data = {
 scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Player" parent="." unique_id=310246453 instance=ExtResource("1_cohtu")]
-position = Vector2(-10.99147, -27.432735)
+position = Vector2(-10.99147, -30.176012)
 scale = Vector2(0.08712325, 0.07937978)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1323415230]
