@@ -1,7 +1,7 @@
 extends Area2D
 var hearts = 0
 @onready var timer: Timer = $Timer
-@onready var collision_shape_2d: CollisionShape2D = $Player/CollisionShape2D
+
 #func heartscheck():
 	#if hearts == 1:
 		#print("heart 1")
