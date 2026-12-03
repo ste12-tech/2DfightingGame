@@ -280,6 +280,42 @@ scale = Vector2(0.3639185, 0.36452797)
 position = Vector2(58, -45)
 scale = Vector2(0.37172487, 0.42318842)
 
+[node name="Coin6" parent="CoinsCollection" unique_id=1656848737 instance=ExtResource("4_g3fkh")]
+position = Vector2(43.999996, -84)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin7" parent="CoinsCollection" unique_id=1214161306 instance=ExtResource("4_g3fkh")]
+position = Vector2(-14.999998, -114)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin8" parent="CoinsCollection" unique_id=1037504441 instance=ExtResource("4_g3fkh")]
+position = Vector2(14.999998, -102.00001)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin9" parent="CoinsCollection" unique_id=866974147 instance=ExtResource("4_g3fkh")]
+position = Vector2(107.99999, -108)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin10" parent="CoinsCollection" unique_id=1355902819 instance=ExtResource("4_g3fkh")]
+position = Vector2(44.000004, -143)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin11" parent="CoinsCollection" unique_id=1689578024 instance=ExtResource("4_g3fkh")]
+position = Vector2(-10.999996, -154)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin12" parent="CoinsCollection" unique_id=732150624 instance=ExtResource("4_g3fkh")]
+position = Vector2(-95.999985, -161.00002)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin13" parent="CoinsCollection" unique_id=1440424484 instance=ExtResource("4_g3fkh")]
+position = Vector2(-44.000004, -213.00002)
+scale = Vector2(0.37172487, 0.42318842)
+
+[node name="Coin14" parent="CoinsCollection" unique_id=1623221544 instance=ExtResource("4_g3fkh")]
+position = Vector2(25.999989, -246)
+scale = Vector2(0.37172487, 0.42318842)
+
 [node name="Platforms" type="Node" parent="." unique_id=1014644091]
 
 [node name="Platform" parent="Platforms" unique_id=1336257238 instance=ExtResource("3_2j816")]
