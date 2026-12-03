@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://dye7tleb6527x"]
+
+[ext_resource type="Script" uid="uid://f8lr2q4lryio" path="res://Scene/main_menu.gd" id="1_kqsxi"]
+[ext_resource type="Texture2D" uid="uid://xjsfjvcokkdu" path="res://Screenshot 2026-12-02 225214.png" id="2_pvidh"]
+[ext_resource type="FontFile" uid="uid://ckrustcgc0kfc" path="res://Assets/fonts/PixelOperator8.ttf" id="3_hptlk"]
+[ext_resource type="FontFile" uid="uid://2g0ej3y74kia" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="4_oqads"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ig2n"]
+texture = ExtResource("2_pvidh")
+modulate_color = Color(0.28485027, 0.28485027, 0.28485027, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.14767182, 0.14767182, 0.1476717, 1)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glbon"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.14767182, 0.14767182, 0.1476717, 1)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlkkf"]
+bg_color = Color(0.37413925, 0.37413928, 0.37413922, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.14767182, 0.14767182, 0.1476717, 1)
+border_blend = true
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 16
+
+[node name="MainMenu" type="Control" unique_id=2133004622]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kqsxi")
+
+[node name="Panel" type="Panel" parent="." unique_id=201028799]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 5.0
+offset_right = 1147.0
+offset_bottom = 661.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_1ig2n")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=890193076]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.3828125
+anchor_top = 0.41512346
+anchor_right = 0.6171875
+anchor_bottom = 0.58487654
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="StartGame" type="Button" parent="VBoxContainer" unique_id=349195999]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jix8l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
+text = "Start Game"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1693046083]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jix8l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
+text = "Options"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=2021317445]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jix8l")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
+text = "Exit"
+
+[node name="Title" type="Label" parent="." unique_id=721216407]
+layout_mode = 0
+offset_left = 274.0
+offset_top = 188.0
+offset_right = 878.0
+offset_bottom = 220.0
+theme_override_colors/font_color = Color(0.24269372, 1, 0, 1)
+theme_override_fonts/font = ExtResource("4_oqads")
+theme_override_font_sizes/font_size = 32
+text = "Godot Adventure Game"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/StartGame" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="onsettings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="onexit_pressed"]

@@ -33,9 +33,8 @@ func _physics_process(delta: float) -> void:
 	heart_2.position = global_position + offset2
 	heart_3.position = global_position + offset3
 
-	
-	
-	
+	if Input.is_action_just_pressed("Pause"):
+		get_tree().change_scene_to_file("res://Scene/main_menu.tscn")
 	
 	
 	# Handle jummp
