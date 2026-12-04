@@ -9,9 +9,6 @@
 [ext_resource type="Script" uid="uid://02tx6er0b1d4" path="res://Scene/game_manager.gd" id="8_kcbv6"]
 [ext_resource type="PackedScene" uid="uid://bipeeelygjses" path="res://Scene/enemy2.tscn" id="8_tujvx"]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1ig2n"]
-distance = -269.35733
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sb48q"]
 texture = ExtResource("2_tujvx")
 0:0/0 = 0
@@ -228,15 +225,6 @@ scale = Vector2(0.3639185, 0.36452797)
 [node name="Player" parent="." unique_id=310246453 instance=ExtResource("1_cohtu")]
 position = Vector2(-10.99147, -30.176012)
 scale = Vector2(0.08712325, 0.07937978)
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1323415230]
-position = Vector2(13.670301, 408.84317)
-scale = Vector2(0.13377778, 0.11922479)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2123625382]
-position = Vector2(-104.65115, -3158.8271)
-scale = Vector2(37.911842, 6.590952)
-shape = SubResource("WorldBoundaryShape2D_1ig2n")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1655297268]
 tile_set = SubResource("TileSet_1ig2n")

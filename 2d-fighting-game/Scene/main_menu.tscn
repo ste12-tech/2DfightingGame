@@ -5,6 +5,7 @@
 [ext_resource type="FontFile" uid="uid://ckrustcgc0kfc" path="res://Assets/fonts/PixelOperator8.ttf" id="3_hptlk"]
 [ext_resource type="FontFile" uid="uid://2g0ej3y74kia" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="4_oqads"]
 [ext_resource type="Script" uid="uid://d0ttdk7sbswf6" path="res://Scene/audio_controll.gd" id="5_pvidh"]
+[ext_resource type="Script" uid="uid://c6wvikmu7r5al" path="res://Scene/check_box.gd" id="6_hptlk"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ig2n"]
 texture = ExtResource("2_pvidh")
@@ -104,7 +105,6 @@ anchor_right = 0.6171875
 anchor_bottom = 0.58487654
 grow_horizontal = 2
 grow_vertical = 2
-metadata/_edit_use_anchors_ = true
 
 [node name="StartGame" type="Button" parent="Buttons" unique_id=349195999]
 layout_mode = 2
@@ -206,8 +206,20 @@ theme_override_fonts/font = ExtResource("3_hptlk")
 theme_override_font_sizes/font_size = 16
 text = "Music"
 
+[node name="CheckBox" type="CheckBox" parent="Options" unique_id=1461401862]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 108.0
+offset_right = 75.0
+offset_bottom = 132.0
+button_pressed = true
+text = "Fullscreen
+"
+script = ExtResource("6_hptlk")
+
 [connection signal="pressed" from="Buttons/StartGame" to="." method="_on_start_game_pressed"]
 [connection signal="pressed" from="Buttons/Button2" to="." method="onsettings_pressed"]
 [connection signal="pressed" from="Buttons/Button3" to="." method="onexit_pressed"]
 [connection signal="pressed" from="Options/Button" to="." method="_on_button_pressed"]
 [connection signal="value_changed" from="Options/AudioControll" to="Options/AudioControll" method="_on_value_changed"]
+[connection signal="toggled" from="Options/CheckBox" to="Options/CheckBox" method="_on_toggled"]
