@@ -26,7 +26,6 @@ MainMenu="*uid://f8lr2q4lryio"
 
 [display]
 
-window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

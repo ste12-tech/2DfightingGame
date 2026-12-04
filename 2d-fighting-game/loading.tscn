@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cb4wfpebljbvt"]
+
+[ext_resource type="FontFile" uid="uid://2g0ej3y74kia" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="1_gov4d"]
+[ext_resource type="Script" uid="uid://cyxulaooueo2n" path="res://loading.gd" id="1_pg7vo"]
+
+[node name="Loading" type="Control" unique_id=633393462]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pg7vo")
+
+[node name="TotalLoad" type="Timer" parent="." unique_id=2113572226]
+wait_time = 5.0
+
+[node name="Dot" type="Timer" parent="." unique_id=1653340419]
+wait_time = 0.5
+
+[node name="Panel" type="Panel" parent="." unique_id=1928653432]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = 576.0
+offset_bottom = 324.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Loding Sign" type="Label" parent="." unique_id=898335107]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -108.0
+offset_top = 252.0
+offset_right = 108.0
+offset_bottom = 284.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_gov4d")
+theme_override_font_sizes/font_size = 32
+text = "Loading"
+
+[node name="Dot2" type="Label" parent="." unique_id=986383253]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -26.5
+offset_top = -44.0
+offset_right = 26.5
+offset_bottom = 44.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "..."
+
+[connection signal="timeout" from="TotalLoad" to="." method="_on_total_load_timeout"]
+[connection signal="timeout" from="Dot" to="." method="_on_dot_timeout"]

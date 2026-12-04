@@ -220,6 +220,7 @@ _data = {
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1qqob"]
 
 [node name="Game2D" type="Node2D" unique_id=479142981]
+position = Vector2(1, 0)
 scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Player" parent="." unique_id=310246453 instance=ExtResource("1_cohtu")]
@@ -286,10 +287,6 @@ scale = Vector2(0.37172487, 0.42318842)
 
 [node name="Coin10" parent="CoinsCollection" unique_id=1355902819 instance=ExtResource("4_g3fkh")]
 position = Vector2(44.000004, -143)
-scale = Vector2(0.37172487, 0.42318842)
-
-[node name="Coin11" parent="CoinsCollection" unique_id=1689578024 instance=ExtResource("4_g3fkh")]
-position = Vector2(-10.999996, -154)
 scale = Vector2(0.37172487, 0.42318842)
 
 [node name="Coin12" parent="CoinsCollection" unique_id=732150624 instance=ExtResource("4_g3fkh")]
@@ -386,10 +383,6 @@ scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Enemy5" parent="Enemy" unique_id=1324896199 instance=ExtResource("8_tujvx")]
 position = Vector2(8, -238)
-scale = Vector2(0.3639185, 0.36452797)
-
-[node name="Enemy6" parent="Enemy" unique_id=1375106926 instance=ExtResource("8_tujvx")]
-position = Vector2(32, -238.00002)
 scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Enemy2" parent="Enemy" unique_id=85562216 instance=ExtResource("8_tujvx")]

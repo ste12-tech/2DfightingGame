@@ -6,3 +6,7 @@ var score = 0
 func add_point():
 	score += 1
 	score_label.text = "You collected " + str(score) + " coins."
+	print(score)
+	if score == 13:
+		print("change")
+		get_tree().change_scene_to_file("res://level2_2d.tscn")
