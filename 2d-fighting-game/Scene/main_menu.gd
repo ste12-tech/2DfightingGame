@@ -4,10 +4,10 @@ extends Control
 @onready var options: Panel = $Options
 
 
-
 func _on_start_game_pressed() -> void:
 	print("start")
 	get_tree().change_scene_to_file("res://Scene/Game.tscn")
+	Global.level = 1
 	
 
 func onsettings_pressed() -> void:

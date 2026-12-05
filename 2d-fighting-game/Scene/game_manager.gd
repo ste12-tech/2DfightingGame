@@ -10,4 +10,4 @@ func add_point():
 	if score == 13:
 		print("change")
 		get_tree().change_scene_to_file("res://Scene/level2_2d.tscn")
-		
+		Global.level = 2

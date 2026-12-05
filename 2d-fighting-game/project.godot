@@ -22,10 +22,11 @@ buses/default_bus_layout="uid://bw6gfrlo160kl"
 [autoload]
 
 Music="*uid://gedqurf8ugea"
-Global="*uid://po35kkhy8427"
+Global="*uid://k37gwue5dnl0"
 
 [display]
 
+window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

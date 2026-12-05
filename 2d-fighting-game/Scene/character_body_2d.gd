@@ -13,6 +13,10 @@ var pause = -1
 var offset = Vector2(-100, 50)
 var offset2 = Vector2(-100, 100)
 var offset3 = Vector2(-100, 150)
+
+
+
+
 @onready var area_2d: Area2D = $Area2D
 func _ready() -> void:
 	heart.visible = true
@@ -30,7 +34,6 @@ func _physics_process(delta: float) -> void:
 	heart_3.position = area_2d.position + offset3
 	
 	if Global.hearts == 1:
-		print("2")
 		heart.visible = false
 	elif Global.hearts == 0:
 		heart_2.visible = false
@@ -75,7 +78,6 @@ func _physics_process(delta: float) -> void:
 			velocity.x = direction * speed
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-		
 	
 		#=====================================================================================
 		#works but there is a better way to do it

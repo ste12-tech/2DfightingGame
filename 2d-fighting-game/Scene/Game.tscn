@@ -4,8 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://cmr5sda00bfyl" path="res://Assets/Sprite/world_tileset.png" id="2_tujvx"]
 [ext_resource type="PackedScene" uid="uid://dggpr3c038kpm" path="res://Scene/Platform.tscn" id="3_2j816"]
 [ext_resource type="PackedScene" uid="uid://pquvcrl5wxje" path="res://Scene/coin.tscn" id="4_g3fkh"]
-[ext_resource type="PackedScene" uid="uid://bkewi2l4t7n5x" path="res://Scene/Killzone.tscn" id="5_jwmyi"]
 [ext_resource type="FontFile" uid="uid://ckrustcgc0kfc" path="res://Assets/fonts/PixelOperator8.ttf" id="7_aawhf"]
+[ext_resource type="PackedScene" uid="uid://dwb4ymlp0glfl" path="res://Scene/kill_p.tscn" id="8_cohtu"]
 [ext_resource type="Script" uid="uid://02tx6er0b1d4" path="res://Scene/game_manager.gd" id="8_kcbv6"]
 [ext_resource type="PackedScene" uid="uid://bipeeelygjses" path="res://Scene/enemy2.tscn" id="8_tujvx"]
 
@@ -217,7 +217,7 @@ _data = {
 &"RESET": SubResource("Animation_t88pq")
 }
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1qqob"]
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_4373m"]
 
 [node name="Game2D" type="Node2D" unique_id=479142981]
 position = Vector2(1, 0)
@@ -315,14 +315,6 @@ scale = Vector2(0.3639185, 0.36452797)
 position = Vector2(46.763836, -22.005133)
 scale = Vector2(0.3639185, 0.36452797)
 
-[node name="Killzone#" parent="." unique_id=1371053770 instance=ExtResource("5_jwmyi")]
-position = Vector2(-398.44086, 49.378925)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone#" unique_id=571599344]
-position = Vector2(420.4238, 3.8146973e-06)
-scale = Vector2(7.1917777, 1)
-shape = SubResource("WorldBoundaryShape2D_1qqob")
-
 [node name="Lable" type="Node" parent="." unique_id=1945933451]
 
 [node name="GB" type="Label" parent="Lable" unique_id=1765950713]
@@ -388,3 +380,12 @@ scale = Vector2(0.3639185, 0.36452797)
 [node name="Enemy2" parent="Enemy" unique_id=85562216 instance=ExtResource("8_tujvx")]
 position = Vector2(3, 7.0000005)
 scale = Vector2(0.3639185, 0.36452797)
+
+[node name="KillP" parent="." unique_id=1241462584 instance=ExtResource("8_cohtu")]
+position = Vector2(-16.487207, 98.75786)
+scale = Vector2(0.07670895, 0.07214618)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillP" unique_id=1504578268]
+position = Vector2(179.10999, -418.26202)
+scale = Vector2(736.0674, 16.209507)
+shape = SubResource("WorldBoundaryShape2D_4373m")

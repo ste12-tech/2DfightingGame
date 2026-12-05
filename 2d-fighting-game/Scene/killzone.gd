@@ -5,9 +5,6 @@ extends Area2D
 	#if hearts == 1:
 		#print("heart 1")
 	#elif hearts == 2:
-		#print("heart 2")
-		#
-
 func _on_body_entered(body: Node2D) -> void:
 	if Global.hearts == 0:
 		print("You died!")
@@ -15,8 +12,7 @@ func _on_body_entered(body: Node2D) -> void:
 		body.get_node("CollisionShape2D").queue_free()
 		timer.start()
 	#else:
-		#heartscheck()
-		
+
 		
 		
 

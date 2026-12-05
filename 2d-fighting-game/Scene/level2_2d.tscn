@@ -4,11 +4,11 @@
 [ext_resource type="Texture2D" uid="uid://cmr5sda00bfyl" path="res://Assets/Sprite/world_tileset.png" id="2_uqibi"]
 [ext_resource type="PackedScene" uid="uid://pquvcrl5wxje" path="res://Scene/coin.tscn" id="3_aymx7"]
 [ext_resource type="PackedScene" uid="uid://dggpr3c038kpm" path="res://Scene/Platform.tscn" id="4_h1k7h"]
-[ext_resource type="PackedScene" uid="uid://bkewi2l4t7n5x" path="res://Scene/Killzone.tscn" id="5_f42x0"]
 [ext_resource type="FontFile" uid="uid://ckrustcgc0kfc" path="res://Assets/fonts/PixelOperator8.ttf" id="6_8r1y4"]
 [ext_resource type="Script" uid="uid://02tx6er0b1d4" path="res://Scene/game_manager.gd" id="7_8suxk"]
 [ext_resource type="FontFile" uid="uid://2g0ej3y74kia" path="res://Assets/fonts/PixelOperator8-Bold.ttf" id="7_bilk7"]
 [ext_resource type="PackedScene" uid="uid://bipeeelygjses" path="res://Scene/enemy2.tscn" id="8_gwoxe"]
+[ext_resource type="PackedScene" uid="uid://dwb4ymlp0glfl" path="res://Scene/kill_p.tscn" id="9_bilk7"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sb48q"]
 texture = ExtResource("2_uqibi")
@@ -180,7 +180,7 @@ texture = ExtResource("2_uqibi")
 physics_layer_0/collision_layer = 1
 sources/3 = SubResource("TileSetAtlasSource_sb48q")
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1qqob"]
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1ig2n"]
 
 [node name="Game2D" type="Node2D" unique_id=479142981]
 position = Vector2(1, 0)
@@ -295,14 +295,6 @@ scale = Vector2(0.3639185, 0.36452797)
 position = Vector2(137, -61)
 scale = Vector2(0.3639185, 0.36452797)
 
-[node name="Killzone#" parent="." unique_id=1371053770 instance=ExtResource("5_f42x0")]
-position = Vector2(-398.44086, 93.2713)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone#" unique_id=571599344]
-position = Vector2(420.4238, 3.8146973e-06)
-scale = Vector2(7.1917777, 1)
-shape = SubResource("WorldBoundaryShape2D_1qqob")
-
 [node name="Lable" type="Node" parent="." unique_id=1945933451]
 
 [node name="GB" type="Label" parent="Lable" unique_id=1765950713]
@@ -371,3 +363,11 @@ scale = Vector2(0.3639185, 0.36452797)
 [node name="Enemy3" parent="Enemy" unique_id=1849389442 instance=ExtResource("8_gwoxe")]
 position = Vector2(137, -192)
 scale = Vector2(0.3639185, 0.36452797)
+
+[node name="Kill" parent="." unique_id=404768521 instance=ExtResource("9_bilk7")]
+position = Vector2(-8.243604, 41.149105)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Kill" unique_id=1523865211]
+position = Vector2(5.495736, 60.35202)
+scale = Vector2(25.071325, 1)
+shape = SubResource("WorldBoundaryShape2D_1ig2n")
