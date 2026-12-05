@@ -3,6 +3,7 @@ var airjump = 1
 const speed = 50
 const SPEED = 25
 const JUMP_VELOCITY = -200
+const jump_pad_height = -300
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 var pause = -1
 @onready var heart_2: Sprite2D = $Heart2
@@ -12,6 +13,7 @@ var pause = -1
 var offset = Vector2(-100, 50)
 var offset2 = Vector2(-100, 100)
 var offset3 = Vector2(-100, 150)
+
 
 
 
