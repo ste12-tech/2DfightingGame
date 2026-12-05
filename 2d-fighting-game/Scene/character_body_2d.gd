@@ -13,28 +13,30 @@ var pause = -1
 var offset = Vector2(-100, 50)
 var offset2 = Vector2(-100, 100)
 var offset3 = Vector2(-100, 150)
-
-
-
-
-
+@onready var area_2d: Area2D = $Area2D
+func _ready() -> void:
+	heart.visible = true
+	heart_2.visible = true
+	heart_3.visible = true
 func _physics_process(delta: float) -> void:
-#	if Input.is_action_just_pressed("pause"):
-#		if pause == 1:
-#			get_tree().paused = true
-#			pause = pause
-#		elif pause == -1:
-#			get_tree().paused = false
-#			pause = 1
-	#roll
+
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	
-	heart.position = global_position + offset
-	heart_2.position = global_position + offset2
-	heart_3.position = global_position + offset3
-
+	
+	heart.position = area_2d.position + offset
+	heart_2.position = area_2d.position + offset2
+	heart_3.position = area_2d.position + offset3
+	
+	if Global.hearts == 1:
+		print("2")
+		heart.visible = false
+	elif Global.hearts == 0:
+		heart_2.visible = false
+	elif Global.hearts == -1:
+		heart_3.visible = false
+	
 	if Input.is_action_just_pressed("Pause"):
 		get_tree().change_scene_to_file("res://Scene/main_menu.tscn")
 	

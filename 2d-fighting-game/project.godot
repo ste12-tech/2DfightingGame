@@ -22,7 +22,7 @@ buses/default_bus_layout="uid://bw6gfrlo160kl"
 [autoload]
 
 Music="*uid://gedqurf8ugea"
-MainMenu="*uid://f8lr2q4lryio"
+Global="*uid://po35kkhy8427"
 
 [display]
 

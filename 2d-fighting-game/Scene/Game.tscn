@@ -224,8 +224,8 @@ position = Vector2(1, 0)
 scale = Vector2(0.3639185, 0.36452797)
 
 [node name="Player" parent="." unique_id=310246453 instance=ExtResource("1_cohtu")]
-position = Vector2(-10.99147, -30.176012)
-scale = Vector2(0.08712325, 0.07937978)
+position = Vector2(-16.487207, -27.432735)
+scale = Vector2(0.07670895, 0.07214618)
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1655297268]
 tile_set = SubResource("TileSet_1ig2n")
