@@ -56,6 +56,7 @@ autoplay = "Idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone#" unique_id=695461713]
 position = Vector2(0, 4.5)
 shape = SubResource("RectangleShape2D_v8gr7")
+debug_color = Color(1.540184e-06, 0.6009849, 0.6962718, 0.41960785)
 
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=1236644145]
 position = Vector2(0, 5)

@@ -9,6 +9,15 @@
 [ext_resource type="Script" uid="uid://02tx6er0b1d4" path="res://Scene/game_manager.gd" id="8_kcbv6"]
 [ext_resource type="PackedScene" uid="uid://bipeeelygjses" path="res://Scene/enemy2.tscn" id="8_tujvx"]
 
+[sub_resource type="Gradient" id="Gradient_cohtu"]
+offsets = PackedFloat32Array(0.024096385, 0.70481926)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6ecxc"]
+gradient = SubResource("Gradient_cohtu")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sb48q"]
 texture = ExtResource("2_tujvx")
 0:0/0 = 0
@@ -226,6 +235,11 @@ scale = Vector2(0.3639185, 0.36452797)
 [node name="Player" parent="." unique_id=310246453 instance=ExtResource("1_cohtu")]
 position = Vector2(-16.487207, -27.432735)
 scale = Vector2(0.07670895, 0.07214618)
+
+[node name="PointLight2D" type="PointLight2D" parent="Player" unique_id=1502638633]
+texture = SubResource("GradientTexture2D_6ecxc")
+offset = Vector2(0.5, 0.5)
+texture_scale = 50.0
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1655297268]
 tile_set = SubResource("TileSet_1ig2n")
